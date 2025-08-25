@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="style.css">
+  <body>
+    <div class="container">
+      <h1>Currency Converter</h1>
+      <form id="currency-form">
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" required />
+        <label for="from-currency">From:</label>
+        <select id="from-currency" required>
+          <option value="INR">INR</option>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="KRW">KRW</option>
+          <option value="AUD">AUD</option>
+          <option value="CAD">CAD</option>
+          <option value="CHF">CHF</option>
+          <option value="CNY">CNY</option>
+          <option value="SEK">SEK</option>
+          <option value="NZD">NZD</option>
+          <option value="SGD">SGD</option>
+          <option value="NOK">NOK</option>
+          <option value="AED">AED</option>
+        </select>
+        <label for="to-currency">To:</label>
+        <select id="to-currency" required>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="INR">INR</option>
+          <option value="AUD">AUD</option>
+          <option value="CAD">CAD</option>
+          <option value="CHF">CHF</option>
+          <option value="CNY">CNY</option>
+          <option value="SEK">SEK</option>
+          <option value="NZD">NZD</option>
+          <option value="SGD">SGD</option>
+          <option value="NOK">NOK</option>
+          <option value="AED">AED</option>
+        </select>
+        <br />
+        <button type="submit">Convert</button>
+      </form>
+      <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
